@@ -17,3 +17,5 @@ This multiplayer social utility mod adds fun, immersive visual animations so you
 
 ### 🙏 Credits:
 * Based on the original **What Are They Up To (Watut)** mod by **Corosus**.
+
+Co-authored-by: Claude <noreply@anthropic.com>
